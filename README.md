@@ -4,7 +4,7 @@
 
 Zendesk Sell is retired on August 31, 2027. Sell Archiver saves your call logs, recordings and documents to your own computer first.
 
-### [Become a tester](https://staracegiuseppe.github.io/sell-archiver/)
+### [Become a tester](https://staracegiuseppe.github.io/sell-archiver/#test)
 
 <img src="archive.png" width="560" alt="A contact page in the offline archive: name, email, phone and city, followed by a call with its summary and recording. Sample data.">
 
